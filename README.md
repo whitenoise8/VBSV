@@ -1,4 +1,4 @@
-# lexible variational approximations for stochastic volatility-managed portfolios
+# Flexible variational approximations for stochastic volatility-managed portfolios
 
 This folder contains the main paper [Bianco and Bernardi (2026+)] and the code to perform semi-parametric variational Bayes inference for univariate stochastic volatility models with arbitrary smoothness in the approximate posterior densities.
 
