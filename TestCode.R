@@ -1,9 +1,8 @@
-#: Last update 13 december 2022
-#: Author: Nicolas Bianco (nicolas.bianco@phd.unipd.it)
+#: Last update 4 december 2026
+#: Author: Nicolas Bianco (nicolas.bianco@kit.edu)
 #: [for any issue, feel free to mail me]
 
-#: Example code for:
-#: Smoothing volatility targeting (Bernardi and Bianchi and Bianco, 2022)
+#: Example code
 
 #: Required packages: 
 #: Rcpp, RcppArmadillo, RcppEigen, RcppNumerical, BH,
